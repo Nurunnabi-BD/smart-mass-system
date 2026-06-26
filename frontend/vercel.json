@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://smart-mass-backend.onrender.com/api/:path*"
+      "destination": "https://smart-mass-system.onrender.com/api/:path*"
     },
     {
       "source": "/:path*",
