@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+/backend/node_modules/
+/frontend/node_modules/
+
+# Environment Variables (Security)
+.env
+/backend/.env
+
+# Production Builds
+dist/
+/frontend/dist/
+
+# OS Files
+.DS_Store
+Thumbs.db
